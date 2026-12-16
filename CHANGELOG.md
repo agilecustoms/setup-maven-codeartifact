@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.9](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.8...v2.5.9) (2026-12-16)
+
+### Miscellaneous
+
+* configure-aws-credentials v6.3.1 -> v6.3.3 ([e431ada](https://github.com/agilecustoms/setup-maven-codeartifact/commit/e431ada60fa10026fb81b1a6d26c693311ce1765))
+
+
 ## [2.5.8](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.7...v2.5.8) (2026-12-16)
 
 ### Dependencies update
