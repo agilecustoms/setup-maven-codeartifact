@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.5.8](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.7...v2.5.8) (2026-12-16)
+
+### Dependencies update
+
+* release with GitHub App instead of PAT GH_PUBLIC_RELEASES_TOKEN ([f9e52ca](https://github.com/agilecustoms/setup-maven-codeartifact/commit/f9e52caee390077a93b4087447bbcbbbe5f880f8))
+
+### Documentation
+
+* AGENTS.md says how changes reach users, placeholders rule moved to code-standards [skip ci] ([4a0322e](https://github.com/agilecustoms/setup-maven-codeartifact/commit/4a0322e694dc70889042bb3fea5b977d0a87d754))
+* AGENTS.md sections in rule 003 order [skip ci] ([819b7a7](https://github.com/agilecustoms/setup-maven-codeartifact/commit/819b7a7acd1c8d469c2fc6774a873c6e0fe3c110))
+
+
 ## [2.5.7](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.6...v2.5.7) (2026-11-27)
 
 ### Documentation
