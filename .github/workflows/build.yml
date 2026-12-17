@@ -14,7 +14,7 @@ jobs:
   Validate:
     runs-on: ubuntu-slim
     permissions:
-      contents: read # required for actions/checkout
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -34,7 +34,7 @@ jobs:
   Input-Validation:
     runs-on: ubuntu-slim
     permissions:
-      contents: read # required for actions/checkout
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -140,7 +140,7 @@ jobs:
   E2E:
     runs-on: ubuntu-latest
     permissions:
-      contents: read # required for actions/checkout
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
