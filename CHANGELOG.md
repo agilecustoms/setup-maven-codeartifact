@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.5.10](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.9...v2.5.10) (2026-12-18)
+
+### Build System
+
+* .release.yml replaces .releaserc.json, release@beta ([0398a7e](https://github.com/agilecustoms/setup-maven-codeartifact/commit/0398a7ed28b2b98d3a5a33d5729a68b550322a03))
+* drop the comment on contents: read [skip ci] ([ac5b6ec](https://github.com/agilecustoms/setup-maven-codeartifact/commit/ac5b6eca652f87ab5d1e91f09e78b26c5dbbf738))
+
+
 ## [2.5.9](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.8...v2.5.9) (2026-12-16)
 
 ### Miscellaneous
