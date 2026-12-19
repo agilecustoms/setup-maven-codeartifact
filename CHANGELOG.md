@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.11](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.10...v2.5.11) (2026-12-19)
+
+### Build System
+
+* release@v6 instead of the beta channel ([085d199](https://github.com/agilecustoms/setup-maven-codeartifact/commit/085d199eb175e6beb0b4afc58ea922af339c17e1))
+
+
 ## [2.5.10](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.9...v2.5.10) (2026-12-18)
 
 ### Build System
