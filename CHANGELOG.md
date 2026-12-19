@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.12](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.11...v2.5.12) (2026-12-19)
+
+### Miscellaneous
+
+* release@beta to test release v7 ([ba59805](https://github.com/agilecustoms/setup-maven-codeartifact/commit/ba598056ac953c14a5abee76d39340a2ed3e230a))
+
+
 ## [2.5.11](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.10...v2.5.11) (2026-12-19)
 
 ### Build System
