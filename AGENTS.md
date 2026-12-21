@@ -30,7 +30,7 @@ Used by *gha-setup-java* (private wrapper with AgileCustoms defaults) and by *re
 
 ## Development
 
-`make lint` (actionlint, shellcheck), all targets are in [Makefile](Makefile).
+`make lint-gha lint-sh` (actionlint, shellcheck), all targets are in [Makefile](Makefile).
 Tests run only in CI (`build.yml`: `Input-Validation`, `Test`): the action runs end to end with a fake `aws` CLI
 
 ## Release procedure
