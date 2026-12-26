@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.5.13](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.12...v2.5.13) (2026-12-26)
+
+### Build System
+
+* lefthook.yml maps changed files to lint and test targets [skip ci] ([909ff0b](https://github.com/agilecustoms/setup-maven-codeartifact/commit/909ff0b4561ebfa458b06788940becccafa8499e))
+* lint target renamed to lint-gha lint-sh [skip ci] ([e69a7c0](https://github.com/agilecustoms/setup-maven-codeartifact/commit/e69a7c05d156497552edb32f002c83d564aa61ce))
+
+### Miscellaneous
+
+* release@v7 instead of the beta channel ([8a07129](https://github.com/agilecustoms/setup-maven-codeartifact/commit/8a07129afa4a6670ea6e6da9ebb3e1564d0aaf3c))
+
+
 ## [2.5.12](https://github.com/agilecustoms/setup-maven-codeartifact/compare/v2.5.11...v2.5.12) (2026-12-19)
 
 ### Miscellaneous
